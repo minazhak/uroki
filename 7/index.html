@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domashka 7</title>
+    <link rel="stylesheet" href="/7/style.css">
+</head>
+<body>
+    <main>
+        <section>
+            <h2>1. Проверка специфичности</h2>
+            <!--У абзаца есть: class="note" — класс note id="hint" — идентификатор hint
+                К этому элементу применяются три CSS-селектора: p, .note и #hint.
+            -->
+            <p class="note" id="hint">
+                Это пример текста для проверки CSS-специфичности.
+            </p>
+
+            <p>
+                Ожидаемый цвет текста — зелёный,
+                так как селектор ID имеет наибольшую специфичность.
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Проверка наследования</h2>
+            <!--Абзац находится внутри div. Он наследует цвет текста от родительского элемента.
+            -->
+            <div class="parent">
+                <p>
+                    Этот текст наследует фиолетовый цвет
+                    от родительского элемента.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2>3. Проверка после удаления ID-правила</h2>
+            <p>
+                Если удалить правило #hint из CSS,
+                текст первого абзаца станет синим,
+                поскольку селектор .note сильнее селектора p.
+            </p>
+        </section>
+    </main>
+</body>
+</html>
