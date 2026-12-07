@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Monkeeeeey — учебный сервис для знакомства с веб-разработкой, программированием и GameDev.">
+    <meta name="theme-color" content="#005194">
+    <title>Domashka 15</title>
+    <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <a class="logo" href="#home" aria-label="Monkeeeeey — на главную">
+            <img src="images/logo.jpg" alt="Логотип Monkeeeeey">
+        </a>
+
+        <nav class="navigation" aria-label="Главная навигация">
+            <a href="#home">Главная</a>
+            <a href="#about">О сервисе</a>
+            <a href="#courses">Курсы</a>
+            <a href="#advantages">Преимущества</a>
+        </nav>
+
+        <a href="#application" class="header-button">Оставить заявку</a>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Начни свой путь в мире технологий вместе с Monkeeeeey</h1>
+                <p class="hero-description">
+                    Учись программировать.
+                </p>
+                <a href="#courses" class="primary-button">Посмотреть курсы</a>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <h2>О нашем сервисе</h2>
+            <p> Monkeeeeey — вымышленная образовательная платформа для тех, кто хочет познакомиться с информационными технологиями. Но правда ничего не обещаем.            </p>
+        </section>
+
+        <section class="advantages section" id="advantages">
+            <h2>Почему выбирают Monkeeeeey</h2>
+
+            <div class="advantages-grid">
+                <article class="advantage-card">
+                    <h3>Понятное обучение</h3>
+                    <p>Материалы расположены от базовых тем к более сложным.</p>
+                </article>
+
+                <article class="advantage-card">
+                    <h3>Практика</h3>
+                    <p>Возможность закреплять знания на учебных проектах.</p>
+                </article>
+
+                <article class="advantage-card">
+                    <h3>Разные направления</h3>
+                    <p>Можно познакомиться с frontend, backend и GameDev.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="catalog section" id="courses">
+            <h2>Направления обучения</h2>
+            <p class="section-description">
+                Выбери направление, с которого хочешь начать.
+            </p>
+
+            <div class="resource-grid">
+                <article class="resource-card">
+                    <span class="category">Frontend</span>
+                    <h3>HTML и CSS</h3>
+                    <p>Изучение структуры веб-страниц и основ оформления сайтов.</p>
+                </article>
+
+                <article class="resource-card">
+                    <span class="category">Frontend</span>
+                    <h3>JavaScript</h3>
+                    <p>Основы программирования и создание интерактивных страниц.</p>
+                </article>
+
+                <article class="resource-card">
+                    <span class="category">Frontend</span>
+                    <h3>React</h3>
+                    <p>Создание интерфейсов с помощью компонентов и управления состоянием.</p>
+                </article>
+
+                <article class="resource-card">
+                    <span class="category">Backend</span>
+                    <h3>Работа с API</h3>
+                    <p>Знакомство с обменом данными между приложениями и серверами.</p>
+                </article>
+
+                <article class="resource-card">
+                    <span class="category">Инструменты</span>
+                    <h3>Git и GitHub</h3>
+                    <p>Контроль версий и совместная работа над проектами.</p>
+                </article>
+
+                <article class="resource-card">
+                    <span class="category">GameDev</span>
+                    <h3>Unity</h3>
+                    <p>Основы разработки интерактивных приложений и игр.</p>
+                </article>
+
+                <article class="resource-card">
+                    <span class="category">Frontend</span>
+                    <h3>TypeScript</h3>
+                    <p>Работа с типами для более понятного и надёжного JavaScript-кода.</p>
+                </article>
+
+                <article class="resource-card">
+                    <span class="category">Инструменты</span>
+                    <h3>Visual Studio Code</h3>
+                    <p>Знакомство с редактором кода и инструментами разработчика.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="application section" id="application">
+            <h2>Оставить заявку на обучение</h2>
+            <p class="section-description">
+                Заполни форму, чтобы выразить интерес к выбранному направлению.
+            </p>
+
+            <form class="application-form" action="#" method="get">
+                <div class="form-field">
+                    <label for="name">Ваше имя</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="привет, Андрей..."
+                        minlength="2"
+                        required
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Электронная почта</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@mail.com"
+                        required
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="course">Направление обучения</label>
+                    <select id="course" name="course" required>
+                        <option value="" disabled selected>Выберите направление</option>
+                        <option value="frontend">Frontend</option>
+                        <option value="backend">Backend</option>
+                        <option value="gamedev">GameDev</option>
+                        <option value="tools">Инструменты разработчика</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="message">Комментарий (необязательно, но желательно)</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Расскажи, зачем ты здесь. Я серьёзно, это приказ."
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="primary-button">
+                    Отправить заявку
+                </button>
+
+                <p class="form-note">
+                    Демонстрационная форма: отправка данных на сервер не настроена. Ээх, очень жаль(нет).
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div>
+            <p class="footer-name">Monkeeeeey</p>
+            <p>Учись, практикуйся, развивайся(или нет).</p>
+        </div>
+
+        <nav class="footer-navigation" aria-label="Навигация в подвале">
+            <a href="#home">Главная</a>
+            <a href="#courses">Курсы</a>
+            <a href="#application">Заявка</a>
+        </nav>
+
+        <p class="copyright">© 2026 Monkeeeeey. Учебный проект.</p>
+    </footer>
+
+</body>
+</html>
